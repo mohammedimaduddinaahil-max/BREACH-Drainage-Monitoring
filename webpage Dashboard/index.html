@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <title> B.R.E.A.C.H </title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css" >
+
+</head>
+
+<body>
+
+          <h1 id="main-heading">B.R.E.A.C.H</h1>
+          <h2 id="dashboard-title"> Monitoring Dashboard</h2>
+          <p id="system-description"> Real-Time Drainage Monitoring System </p>
+
+       <p id="project-fullname">  Blockage Recognition and Early Alerting for City Hydro-networks </p>
+
+       <div class="monitor-container"> 
+      
+        <div class="monitor-card">
+        <h2>Upstream Monitoring</h2>
+        <p> Water Level: <span id="upstream-level">4.5</span> cm</p>
+        </div>
+
+
+        <div class="monitor-card">
+        <h2>  Downstream Monitoring</h2>
+        <p> Water Level: <span id="downstream-level">2.0</span> cm</p>
+        
+         </div>
+         
+         <div class="monitor-card">
+            <h2>Water Level Difference</h2>
+            <p> Difference:
+                <span id="level-difference">2.5</span> cm
+            </p>
+         </div>
+
+         <div class="monitor-card">
+            <h2> Blockage Status</h2> 
+         <p id="blockage-status">WAITING</p>
+        </div>
+        </div>
+        <section class="telemetry-section">
+
+            <h2> Live Telemetry</h2>
+            <p> Real-Time Water Level Monitoring</p>
+            <div class="telemetry-chart" > 
+                <canvas id="water-level-chart"></canvas>
+            </div>
+            
+        </section>
+
+        <section class="alerts-section">
+            <h2> Recent Alerts</h2>
+            <p> Latest Drainage System Notifications</p>
+
+            <div class="alerts-container" id="alerts-list"> 
+                <p> No alerts recorded yet.</p>
+            </div>
+
+        </section>
+
+        <section class="system-section">
+
+            <h2> System Information </h2>
+            <div class="system-container">
+                <div class="system-card">
+                    <h3> Device ID</h3>
+                    <p id="device-id">Device_01</p>
+
+                </div>
+            <div class="system-card">
+               <h3>Connection Status</h3>
+               <p id="connection-status">Waiting for connection</p>
+            </div>
+
+            <div class="system-card">
+            <h3> Last Updated</h3>
+            <p id="last-updated">Waiting for data</p>
+            </div>
+
+            </div>
+
+        </section>
+
+        <footer class="dashboard-footer"> 
+
+            <p> B.R.E.A.C.H - Real-Time Drainage Monitoring System </p>
+            <p>Blockage Recognition and Early Alerting for City Hydro-networks</p>
+        </footer>
+
+       <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script type="module" src="script.js"></script>
+</body>
+</html> 
